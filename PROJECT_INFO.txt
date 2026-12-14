@@ -1,0 +1,5 @@
+Project: Beauty & Wellness Customer Analytics
+Type: Python + Streamlit web application
+Purpose: Customer purchase behaviour and repeat-purchase analysis
+Sample data: Synthetic demonstration data only
+Start command: python -m streamlit run app.py
