@@ -1,0 +1,4 @@
+dataset,rows_before,rows_after,exact_duplicates_before,duplicates_removed,missing_cells_before,missing_cells_after,outlier_flags_created,columns_after
+customers,6,6,0,0,0,1,0,2
+orders,8,7,1,1,0,0,3,14
+products,3,3,0,0,0,0,0,6

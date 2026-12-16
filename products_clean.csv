@@ -1,0 +1,4 @@
+product_id,product_name,category,brand,price,business_rule_issue
+P01,Hydrating Face Cream,skincare,Glow Labs,500,False
+P02,Repair Shampoo,haircare,Shine Co,1200,False
+P03,Fresh Bloom Perfume,fragrance,Aroma House,300,False

@@ -1,0 +1,8 @@
+order_id,customer_id,order_date,product_id,quantity,unit_price,discount,order_status,revenue,quantity_outlier_flag,unit_price_outlier_flag,discount_outlier_flag,revenue_outlier_flag,business_rule_issue_x,product_name,category,brand,price,business_rule_issue_y
+O1001,C001,2024-02-01,P01,2,500,0.1,completed,900,False,False,False,False,False,Hydrating Face Cream,skincare,Glow Labs,500,False
+O1002,C002,2024-02-15,P02,1,1200,0.0,completed,1200,False,False,False,False,False,Repair Shampoo,haircare,Shine Co,1200,False
+O1003,C001,2024-03-10,P03,3,300,0.05,completed,855,False,False,False,False,False,Fresh Bloom Perfume,fragrance,Aroma House,300,False
+O1004,C003,2024-03-25,P01,0,500,0.1,completed,0,False,False,False,True,True,Hydrating Face Cream,skincare,Glow Labs,500,False
+O1005,C004,2024-04-10,P02,1,1200,0.15,cancelled,1020,False,False,False,False,False,Repair Shampoo,haircare,Shine Co,1200,False
+O1006,C005,2024-05-01,P03,2,300,0.0,completed,600,False,False,False,False,False,Fresh Bloom Perfume,fragrance,Aroma House,300,False
+O1007,C006,2024-06-15,P01,20,500,0.05,completed,9500,True,False,False,True,False,Hydrating Face Cream,skincare,Glow Labs,500,False
