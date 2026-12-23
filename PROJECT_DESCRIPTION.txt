@@ -1,0 +1,3 @@
+Beauty & Wellness Customer Analytics — Week 4
+
+This software provides an interactive exploratory data analysis and feature engineering workflow for beauty and wellness retail transaction data. It uses Python, Pandas, NumPy, Matplotlib, Seaborn, and Streamlit. Users can upload cleaned customer, order, and product CSV files, inspect data quality, analyze sales and category trends, explore customer purchasing behaviour, generate customer-level features, and download CSV outputs. The application is designed to continue the Week 3 preprocessing project and provides a practical foundation for later customer segmentation and repeat-purchase modeling.
